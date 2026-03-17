@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Películas y Actores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Relaciones N-N con Sequelize</h1>
+
+    <section class="bloque">
+      <h2>Películas</h2>
+      <button id="btnPeliculas">Mostrar películas</button>
+      <div id="listaPeliculas"></div>
+    </section>
+
+    <section class="bloque">
+      <h2>Actores</h2>
+      <button id="btnActores">Mostrar actores</button>
+      <div id="listaActores"></div>
+    </section>
+
+    <section class="bloque">
+      <h2>Crear película</h2>
+      <form id="formPelicula">
+        <input type="text" id="titulo" placeholder="Título" required>
+        <input type="number" id="anio" placeholder="Año" required>
+        <button type="submit">Agregar película</button>
+      </form>
+    </section>
+
+    <section class="bloque">
+      <h2>Crear actor</h2>
+      <form id="formActor">
+        <input type="text" id="nombre" placeholder="Nombre" required>
+        <input type="date" id="fecha_nacimiento" required>
+        <button type="submit">Agregar actor</button>
+      </form>
+    </section>
+
+    <section class="bloque">
+      <h2>Asignar actor a película</h2>
+      <form id="formAsignar">
+        <input type="number" id="pelicula_id" placeholder="ID película" required>
+        <input type="number" id="actor_id" placeholder="ID actor" required>
+        <button type="submit">Asignar actor</button>
+      </form>
+    </section>
+
+    <section class="bloque">
+      <h2>Respuesta</h2>
+      <div id="respuesta"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
